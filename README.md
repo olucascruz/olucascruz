@@ -1,32 +1,52 @@
 <h1>Olá sou olucas</h1>
-<p>Sou um desenvolvedor de software, graduando em Sistemas de Informação.</p>
+Sou desenvolvedor de software com experiência em desenvolvimento de aplicações, automação de processos e integração de sistemas, além de processamento e transformação de dados. Gosto de construir soluções que simplificam processos e resolvem problemas reais.
 
-<h3>Áreas de interesse</h3>
-<p> - Desenvolvimento Web </p>
-<p> - Desenvolvimento de RPA - Robotic Process Automation</p>
+Áreas de atuação
 
-Perfil beecrowd - https://judge.beecrowd.com/pt/profile/592929
+Backend e APIs: Python, FastAPI e PostgreSQL.
 
-Problemas Resolvidos: 56
+Automação e RPA: Python, Selenium, BotCity, Power Automate e n8n.
+
+Engenharia de Dados: SQL, PySpark e Databricks.
+
+Desenvolvimento Web: React e TypeScript.
+
 
 <hr>
-<div align="center">
-  <a href="https://github.com/olucascruz">
-  
-  <img width="550em"  src="https://github-readme-stats.vercel.app/api/top-langs/?username=olucascruz&layout=compact&langs_count=7&theme=dracula&hide=ShaderLab,HlSL,jupyter%20notebook"/>
-  <br>
-   <img height="200em" src="https://github-readme-streak-stats.herokuapp.com?user=olucascruz&theme=dracula&date_format=M%20j%5B%2C%20Y%5D"/>
-  <br>
- 
-  
-</div>
-<div style="display: inline_block"><br>
-  <img align="center" alt="Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-  <img align="center" alt="Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">  
-  <img align="center" alt="Csharp" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg">
-  <img align="center" alt="Unity" src="https://user-images.githubusercontent.com/69447962/189151329-d2417ec5-b730-40df-8ccc-42195f25e76b.png">
-</div>
+
+<h3 align="center">Atividade no GitHub</h3>
+
+<p align="center">
+  <img
+    src="https://github-readme-streak-stats.herokuapp.com?user=olucascruz&amp;theme=dracula&amp;hide_border=true&amp;border_radius=10"
+    height="165"
+    alt="GitHub Streak do olucas"
+  />
+</p>
+
+<h3 align="center">Tecnologias e ferramentas</h3>
+
+<p align="center">
+  <strong>Desenvolvimento</strong>
+  <br><br>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&amp;logo=typescript&amp;logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&amp;logo=react&amp;logoColor=61DAFB" alt="React">
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL">
+</p>
+
+<p align="center">
+  <strong>Automação e dados</strong>
+  <br><br>
+  <img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&amp;logo=selenium&amp;logoColor=white" alt="Selenium">
+  <img src="https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&amp;logo=apachespark&amp;logoColor=white" alt="PySpark">
+  <img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&amp;logo=databricks&amp;logoColor=white" alt="Databricks">
+  <img src="https://img.shields.io/badge/Power_Automate-0066FF?style=for-the-badge" alt="Power Automate">
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge" alt="n8n">
+  <img src="https://img.shields.io/badge/BotCity-6655CC?style=for-the-badge" alt="BotCity">
+</p>
+
 
   ##
